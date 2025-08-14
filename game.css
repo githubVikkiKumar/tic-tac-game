@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #a4497f, #6b2d5c);
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.container {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5vmin;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 1.5rem;
+    padding: 1.5vmin;
+    box-shadow: 0 0 2rem rgba(0, 0, 0, 0.3);
+}
+
+.box {
+    width: 18vmin;
+    height: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(220, 85, 182, 0.5);
+    font-size: 8vmin;
+    cursor: pointer;
+    background: linear-gradient(145deg, #f7a8d3, #dc55b6);
+    color: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.box:hover:not(:disabled) {
+    transform: scale(1.05);
+    box-shadow: 0 0 1.5rem rgba(220, 85, 182, 0.7);
+}
+
+.box:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+#rest-btn {
+    width: 20vmin;
+    height: 5vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(131, 7, 214, 0.5);
+    font-size: 2.5vmin;
+    margin-top: 2rem;
+    cursor: pointer;
+    background: linear-gradient(145deg, #e6399b, #bf0985);
+    color: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#rest-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 1.5rem rgba(131, 7, 214, 0.7);
+}
+
+#new-btn {
+    width: 20vmin;
+    height: 5vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(81, 220, 16, 0.5);
+    font-size: 2.5vmin;
+    margin-top: 2rem;
+    cursor: pointer;
+    background: linear-gradient(145deg, #6be01f, #51dc10);
+    color: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#new-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 1.5rem rgba(81, 220, 16, 0.7);
+}
+
+#msg {
+    padding: 1px;
+    font-size: 5vmin;
+    color: #08ce33;
+    margin-top: 1rem;
+    height: 20px;
+    font-weight: bold;
+    text-shadow: 0 0 0.5rem rgba(8, 206, 51, 0.5);
+    transition: opacity 0.3s ease;
+}
+
+.hide {
+    display: none;
+    opacity: 0;
+}
